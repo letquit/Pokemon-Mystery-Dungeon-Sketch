@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-5470813504309713957
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 347ffbb79cbed7e41b0a94dadcf88a73, type: 3}
+  m_Name: SketchSettings
+  m_EditorClassIdentifier: Assembly-CSharp::Sketch.SketchSettings
+  active: 1
+  sketchTexture:
+    m_OverrideState: 1
+    m_Value: {fileID: 2800000, guid: b250684b947669e4995226bda80ec454, type: 3}
+    dimension: 1
+  sketchColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0, b: 0, a: 0.9019608}
+  sketchTiling:
+    m_OverrideState: 1
+    m_Value: {x: 2, y: 2}
+  sketchThresholds:
+    m_OverrideState: 1
+    m_Value: {x: 0.05, y: 0.3}
+  crossHatching:
+    m_OverrideState: 1
+    m_Value: 0
+  blurAmount:
+    m_OverrideState: 1
+    m_Value: 100
+  blurStepSize:
+    m_OverrideState: 1
+    m_Value: 3
+  extendDepthSensitivity:
+    m_OverrideState: 1
+    m_Value: 0.00324
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: SketchVolumeProfile
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.VolumeProfile
+  components:
+  - {fileID: -5470813504309713957}
